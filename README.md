@@ -35,6 +35,7 @@ The project relies on the following packages:
 If your motherboard's sensors are unsupported or blocked, the application will gracefully fall back and display:
 ```text
 No motherboard sensors detected.
+```
 
 ## Installation & Running (Pre-Built `net11.0` Folder)
 
